@@ -13,9 +13,9 @@ const offenDenkenHref = `${baseUrl}/offen-denken/`;
 >
 	<Header />
 
-	<main class="w-full">
+	<main class="mx-auto w-full max-w-[1920px]">
 		<!-- ===== HERO SECTION ===== -->
-		<section class="relative mx-auto flex min-h-[100vh] w-full items-center overflow-hidden pt-20 max-md:min-h-[calc(100vh-2rem)]">
+		<section id="hero-section" class="relative mx-auto flex min-h-[100vh] w-full items-center overflow-hidden pt-20 max-md:min-h-[calc(100vh-2rem)]">
 			<div
 				class="absolute inset-0 bg-[image:var(--hero-image)] bg-left-top bg-no-repeat bg-cover max-md:bg-[image:linear-gradient(to_bottom,transparent_25%,var(--color-warm-bg)_42%),var(--hero-image)] max-md:bg-[position:center,8%_5rem] max-md:bg-[length:100%_100%,auto_60vh] min-[640px]:max-md:bg-[length:100%_100%,100%_auto] max-md:bg-no-repeat max-md:bg-[var(--color-warm-bg)] min-[1536px]:bg-left-top"
 				style={`--hero-image: url("${baseUrl}/martin-bendl-hero-background.png?v=1")`}
@@ -26,7 +26,7 @@ const offenDenkenHref = `${baseUrl}/offen-denken/`;
 			<!-- Hero text content (right side on desktop) -->
 			<div
 				id="hero-text-content"
-				class="relative z-10 mt-auto flex w-full flex-col justify-start self-stretch px-6 py-12 md:mt-0 md:ml-[40%] md:w-[60%] md:py-0 lg:px-12 xl:px-16 max-md:ml-0 max-md:pt-[40vh]"
+				class="relative z-10 mt-auto flex w-full flex-col justify-start self-stretch px-6 py-12 md:mt-0 md:ml-[40%] md:w-[60%] md:pt-0 md:pb-56 lg:px-12 xl:px-16 max-md:ml-0 max-md:pt-[40vh]"
 			>
 				<div class="max-w-2xl">
 					<h1 class="hero-title text-5xl sm:text-6xl md:text-6.5xl lg:text-7xl xl:text-8xl font-sans font-bold text-[var(--color-text-primary)] leading-[0.98] tracking-tight mb-6 md:mb-6">
@@ -268,5 +268,43 @@ const offenDenkenHref = `${baseUrl}/offen-denken/`;
 
 	#dock:has(> span:nth-child(2) > a:is(:hover, :focus)) .dock-divider {
 		opacity: 0;
+	}
+</style>
+
+<style is:global>
+	@media (min-width: 768px) {
+		html {
+			font-size: clamp(14px, 1.2vw, 16px);
+		}
+	}
+
+	@media (min-width: 768px) and (max-height: 880px) {
+		#hero-section {
+			padding-top: 3.5rem;
+		}
+		#hero-text-content {
+			padding-bottom: 10rem;
+		}
+		#hero-section .hero-title {
+			font-size: 4.2rem;
+			margin-bottom: 0.75rem;
+		}
+		#hero-paragraph {
+			margin-bottom: 0.75rem;
+		}
+		#hero-dock {
+			padding-top: 1rem;
+			padding-bottom: 1rem;
+		}
+		#hero-offen-denken {
+			margin-top: -10rem;
+			bottom: 20px;
+		}
+	}
+
+	@media (min-width: 768px) and (max-height: 670px) {
+		#hero-dock {
+			margin-top: 0.5rem;
+		}
 	}
 </style>
