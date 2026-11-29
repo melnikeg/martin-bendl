@@ -29,7 +29,7 @@ const brandClass = 'text-[1.15rem] font-semibold tracking-tight text-white group
 >
 	<div id="site-header-content" class:list={['mx-auto px-6 lg:pl-40 lg:pr-10 h-full flex items-center', isHomePage ? 'justify-end' : 'justify-between']}>
 		<!-- Brand / Logo with mountain SVG -->
-		<a id="site-header-brand" href={homeHref} class:list={['group flex items-center gap-3', isHomePage && 'mr-70 max-md:mr-0']}>
+		<a id="site-header-brand" href={homeHref} class:list={['group flex items-center gap-3', isHomePage && 'xl:mr-70 lg:mr-40 md:mr-20 max-md:mr-0']}>
 			<img
 				src={`${baseUrl}/${isHomePage ? 'bayerischer-wald.svg' : 'wald-logo-footer.svg'}`}
 				data-top-logo={`${baseUrl}/bayerischer-wald.svg`}
