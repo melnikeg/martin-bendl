@@ -137,10 +137,10 @@ const offenDenkenHref = `${baseUrl}/offen-denken/`;
 			<div class="mx-auto w-[calc(100%-3rem)] max-w-[1220px] min-[1024px]:ml-10 min-[1024px]:mr-6 min-[1024px]:w-[calc(100%-4rem)] min-[1280px]:mx-auto min-[1280px]:w-[calc(100%-5rem)]">
 				<div class="bg-[#fff5eb] rounded-2xl shadow-xl shadow-black/5 border border-[var(--color-border-soft)] p-8 md:pl-10 md:pr-0 md:pt-5 md:pb-5 flex flex-col md:flex-row items-start md:items-center justify-between gap-3">
 					<div id="offen-denken-inner" class="max-w-[48rem] min-[1536px]:max-w-[55rem] opacity-0 translate-x-8 transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] motion-reduce:opacity-100 motion-reduce:translate-x-0">
-						<p class="text-xs uppercase tracking-[0.2em] text-[var(--color-olive)] font-semibold mb-2">
+						<p class="text-xs uppercase tracking-[0.2em] text-[var(--color-olive)] font-semibold mb-1">
 							Offen Denken
 						</p>
-						<h2 class="tracking-[0.005em] text-2xl sm:text-3xl md:text-[1.75rem] font-sans font-bold text-[var(--color-text-primary)] leading-tight mb-2">
+						<h2 class="tracking-[0.005em] text-2xl sm:text-3xl md:text-[1.75rem] font-sans font-bold text-[var(--color-text-primary)] leading-tight">
 							Raum für Gedanken, die sonst keinen Platz finden.
 						</h2>
 						<h3 class="text-[1.4rem] font-bold text-[#686057]">
@@ -305,6 +305,12 @@ const offenDenkenHref = `${baseUrl}/offen-denken/`;
 	@media (min-width: 768px) and (max-height: 670px) {
 		#hero-dock {
 			margin-top: 0.5rem;
+		}
+	}
+
+	@media (min-width: 768px) and (max-height: 640px) {
+		#hero-section .hero-title {
+			font-size: 3rem;
 		}
 	}
 </style>
