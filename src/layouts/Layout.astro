@@ -1,5 +1,16 @@
 ---
 import '../styles/global.css';
+import '@fontsource/cormorant-garamond/400.css';
+import '@fontsource/cormorant-garamond/500.css';
+import '@fontsource/cormorant-garamond/600.css';
+import '@fontsource/cormorant-garamond/700.css';
+import '@fontsource/cormorant-garamond/400-italic.css';
+import '@fontsource/cormorant-garamond/600-italic.css';
+import '@fontsource/plus-jakarta-sans/300.css';
+import '@fontsource/plus-jakarta-sans/400.css';
+import '@fontsource/plus-jakarta-sans/500.css';
+import '@fontsource/plus-jakarta-sans/600.css';
+import '@fontsource/plus-jakarta-sans/700.css';
 
 interface Props {
 	title?: string;
@@ -28,11 +39,6 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, '');
 		<meta property="og:description" content={description} />
 		<meta property="og:image" content={`${baseUrl}/martin-bendl.jpg`} />
 		<meta property="og:type" content="website" />
-		
-		<!-- Google Fonts: Cormorant Garamond (Editorial Serif) & Plus Jakarta Sans -->
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-		<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 	</head>
 	<body class="min-h-screen bg-[var(--color-warm-bg)] font-sans text-[var(--color-text-primary)] antialiased selection:bg-[var(--color-olive)] selection:text-white flex flex-col justify-between">
 		<slot />
