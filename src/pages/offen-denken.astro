@@ -12,46 +12,68 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, '');
 >
 	<Header />
 
-	<main class="w-full pt-20 md:pt-14">
-		<section class="mx-auto max-w-[1280px] px-6 py-10 md:px-10 md:py-14">
-			<div class="flex flex-col items-center">
-				<p class="mb-5 text-2xl font-bold tracking-tight text-[var(--color-olive-dark)] sm:text-3xl">
-					Noch im Aufbau
+	<main class="w-full">
+		<div class="h-20 md:h-14" aria-hidden="true"></div>
+		<section class="mx-auto max-w-[1280px] px-6 pb-10 pt-5 md:px-10 md:pb-16 md:pt-8">
+			<p class="mb-4 text-[0.66rem] font-bold uppercase tracking-[0.22em] text-[var(--color-olive-dark)] sm:text-xs">
+				EIN PROJEKT VON MARTIN BENDL
+			</p>
+
+			<h1 class="font-sans text-4xl font-bold leading-[1.05] tracking-tight text-[var(--color-text-primary)] sm:text-5xl md:text-[3.25rem]">
+				Offen Denken
+			</h1>
+			<p class="mt-3 font-serif text-[1.35rem] leading-tight text-[var(--color-olive-dark)] sm:text-2xl md:text-[1.65rem]">
+				Persönliches Sparring für emotionale Klarheit.
+			</p>
+
+			<figure class="mt-5 overflow-hidden rounded-xl">
+				<img
+					src={`${baseUrl}/meine-geschichte/offen-denken-sparring.jpg`}
+					alt="Zwei ruhige Sessel und ein kleiner Tisch in einem hellen Raum"
+					class="aspect-[16/7] w-full object-cover object-[center_95%]"
+					width="1152"
+					height="504"
+					fetchpriority="high"
+				/>
+			</figure>
+
+			<p class="mt-5 border-b border-[var(--color-border-soft)] pb-5 font-serif text-xl leading-[1.25] text-[var(--color-olive-dark)] sm:text-2xl md:text-[1.65rem]">
+				Vielleicht brauchst du jemanden, bei dem du endlich OFFEN reden und frei DENKEN kannst.
+			</p>
+
+			<div class="mt-5 space-y-4 text-sm leading-[1.55] text-[var(--color-text-secondary)] sm:text-base md:text-[1.05rem]">
+				<p>
+					Aus meiner Freude an echten Gesprächen ist „Offen Denken“ entstanden. Ein Raum für Menschen, die ihre Gedanken sortieren, offen reden oder eine neue Perspektive gewinnen möchten.
 				</p>
-				<figure class="mx-auto w-full max-w-[28rem] md:max-w-[32rem]">
-					<img
-						src={`${baseUrl}/offen-denken-illustration.svg`}
-						alt="Zwei offene Gesprächsblasen als Symbol für persönliches Sparring"
-						class="h-auto w-full"
-						width="640"
-						height="520"
-						fetchpriority="high"
-					/>
-				</figure>
+				<p>
+					Manchmal tut es gut, mit jemandem zu sprechen, der nicht Teil der eigenen Geschichte ist. Jemandem, der aufmerksam zuhört, Fragen stellt und einen Blick von außen mitbringt.
+				</p>
 			</div>
 
-			<div class="mx-auto mt-10 max-w-2xl md:mt-12">
-				<p class="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-[var(--color-olive)]">
-					Ein Projekt von Martin Bendl
+			<aside class="mt-7 rounded-xl border border-[var(--color-border-soft)] bg-white px-5 py-5 sm:px-6 md:px-7 md:py-6">
+				<h2 class="font-sans text-xl font-bold leading-tight text-[var(--color-olive-dark)] sm:text-2xl">
+					Hier entsteht etwas Neues.
+				</h2>
+				<p class="mt-2 max-w-3xl text-sm leading-[1.55] text-[var(--color-text-secondary)] sm:text-base">
+					Die eigenständige Homepage von „Offen Denken“ befindet sich derzeit im Aufbau. Schon bald erfährst du hier mehr über mein persönliches Sparring.
 				</p>
-				<h1 class="mb-5 text-4xl font-bold leading-tight tracking-tight text-[var(--color-text-primary)] sm:text-5xl md:text-6xl">
-					Offen Denken
-				</h1>
-				<p class="mb-5 text-xl font-semibold leading-snug text-[#5B4D42] sm:text-2xl">
-					Persönliches Sparring für emotionale Klarheit.
+				<p class="mt-4 text-sm leading-[1.55] text-[var(--color-text-secondary)] sm:text-base">
+					Wenn du bereits neugierig geworden bist, freue ich mich über deine Nachricht.
 				</p>
-				<div class="space-y-4 text-sm leading-relaxed text-[var(--color-text-secondary)] sm:text-base">
-					<p>
-						Aus meiner Freude an echten Gesprächen ist inzwischen auch etwas Neues entstanden: persönliches Sparring für Menschen, die Gedanken sortieren, offen reden oder eine neue Perspektive gewinnen möchten.
-					</p>
-					<p>
-						Warum es manchmal guttun kann, mit jemandem zu sprechen, der nicht Teil der eigenen Geschichte ist, erzähle ich auf Offen Denken.
-					</p>
-					<p class="pt-4 text-xs italic text-[var(--color-text-secondary)] sm:text-sm">
-						<strong class="font-semibold text-[var(--color-text-primary)]">Hinweis:</strong> Das persönliche Sparring und die Beratungsgespräche stellen keine Psychotherapie oder heilkundliche Behandlung im Sinne des Psychotherapeutengesetzes oder Heilpraktikergesetzes dar. Es werden keine Diagnosen gestellt oder Heilversprechen abgegeben.
-					</p>
-				</div>
-			</div>
+				<a
+					href="#"
+					class="group mt-5 inline-flex origin-center items-center gap-3 rounded-xl bg-[var(--color-olive)] px-6 py-2.5 text-base font-medium text-white shadow-lg shadow-[var(--color-olive)]/20 transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] hover:-translate-y-0.5 hover:scale-[1.08] hover:bg-[var(--color-olive-dark)] hover:shadow-xl hover:shadow-[var(--color-olive)]/30 focus-visible:scale-[1.05]"
+				>
+					Kontakt aufnehmen
+					<svg class="h-5 w-5 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+						<path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+					</svg>
+				</a>
+			</aside>
+
+			<p class="mt-5 text-[0.68rem] italic leading-[1.5] text-[var(--color-text-muted)] sm:text-xs md:text-sm">
+				Hinweis: Das persönliche Sparring und die Beratungsgespräche stellen keine Psychotherapie oder heilkundliche Behandlung im Sinne des Psychotherapeutengesetzes oder Heilpraktikergesetzes dar. Es werden keine Diagnosen gestellt oder Heilversprechen abgegeben.
+			</p>
 		</section>
 	</main>
 
